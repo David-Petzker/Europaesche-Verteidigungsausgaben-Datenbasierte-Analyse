@@ -65,11 +65,14 @@ Die Datenvalidierung ergab eine vollständige Übereinstimmung innerhalb der def
 
 Das interaktive Tableau-Dashboard visualisiert den geografischen Untersuchungsumfang, die zeitliche Entwicklung der Militärausgaben Deutschlands und der Ukraine sowie die länderspezifischen Unterschiede anhand vergleichender Diagramme.
 
+![Tableau-Dashboard – Europäische Verteidigungsausgaben](02.%20Dashboard.png)
+
 ## Limitationen
 
 Die Analyse beschränkt sich auf 15 ausgewählte europäische Länder und zwei finanzielle Kennzahlen. Sie ermöglicht Aussagen über die Entwicklung der Militärausgaben, jedoch keine unmittelbaren Rückschlüsse auf die militärische Leistungsfähigkeit oder die Effizienz der eingesetzten finanziellen Mittel.
 
 ## Projektdokumentation
+[Ausführliche Projektdokumentation (PDF)](01.%20readme.pdf)
 
 Die ausführliche PDF-Dokumentation enthält die vollständige Methodik, die Ergebnisinterpretation, Handlungsempfehlungen sowie mögliche Weiterentwicklungen der Analyse.
 
